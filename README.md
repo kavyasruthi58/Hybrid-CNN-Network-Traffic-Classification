@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Hybrid CNN Network Traffic Classification
+# Hybrid CNN Network Traffic Classification
 
 ### Deep Learning-Based Intrusion Detection & Network Traffic Analysis
 
